@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;600;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Borderless Navbar -->
+    <nav class="navbar">
+        <div class="logo">PROP CAPITAL</div>
+        <ul class="nav-links">
+            <li><a href="#">Challenges</a></li>
+            <li><a href="#">How it Works</a></li>
+            <li><a href="#">Scaling</a></li>
+            <li><a href="#">FAQ</a></li>
+        </ul>
+        <a href="#" class="btn-primary">Client Area</a>
+    </nav>
+
+    <!-- Light Black Overlay -->
+    <div class="overlay"></div>
+
+    <div class="scroll-container">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1>Unlock Your<br>Trading Potential</h1>
+            <p>We provide the capital. You keep up to 90% of the profits.</p>
+            <a href="#" class="cta-button">Start Challenge</a>
+        </div>
+    </div>
+
+    <section class="content-section">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>0% Spread</h3>
+                <p>Trade with raw spreads and lowest commissions in the industry.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fast Payouts</h3>
+                <p>Withdraw your profits bi-weekly with our instant payout system.</p>
+            </div>
+            <div class="feature-card">
+                <h3>No Time Limits</h3>
+                <p>Take your time to pass the challenge. No stress, just trading.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section dark-bg">
+        <h2>Our Evaluation Process</h2>
+        <p>Prove your skills in 2 simple phases and get funded.</p>
+        <div class="steps-container">
+            <div class="step">
+                <span class="step-num">01</span>
+                <h3>Phase 1</h3>
+                <p>Hit the profit target while respecting drawdown limits.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">02</span>
+                <h3>Phase 2</h3>
+                <p>Verify your consistency and risk management.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">03</span>
+                <h3>funded</h3>
+                <p>Trade our capital and earn real money.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
